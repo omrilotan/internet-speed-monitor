@@ -21,7 +21,7 @@ path = "src/main.rs"
 # GUI
 eframe = { version = "0.37", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
 # monochrome_emoji_fonts: the bundled emoji fonts the menus and buttons rely on.
-egui = { version = "0.37", features = ["monochrome_emoji_fonts"] }
+egui = { version = "0.38", features = ["monochrome_emoji_fonts"] }
 egui_extras = { version = "0.37", features = ["datepicker"] }
 egui_plot = "0.38"
 # The event loop eframe runs on; owned here so it outlives the window.
