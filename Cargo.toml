@@ -60,7 +60,7 @@ objc2-foundation = { version = "0.3", default-features = false, features = ["std
 winresource = "0.1"
 
 [dev-dependencies]
-egui_kittest = { version = "0.37", features = ["wgpu", "snapshot"] }
+egui_kittest = { version = "0.38", features = ["wgpu", "snapshot"] }
 
 [profile.release]
 opt-level = 3
